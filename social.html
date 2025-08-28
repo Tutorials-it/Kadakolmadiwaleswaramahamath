@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Social Work | Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      .top-bar { flex-direction: column; text-align: center; gap: 10px; }
+      .top-bar h1 { font-size: 20px; }
+      .temple-logo { width: 60px; height: 60px; }
+      .lang-switch { justify-content: center; }
+      nav ul { flex-direction: column; }
+      nav ul li a { padding: 10px; text-align: center; }
+      .social-work-section { padding: 20px 10px; }
+      .social-content p { font-size: 1rem; }
+      .support-btn { width: 100%; padding: 14px; font-size: 16px; }
+      footer > div { flex-direction: column; align-items: flex-start; gap: 20px; }
+    }
+
+    body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #fff6e5; color: #333; }
+    header { background: white; border-bottom: 2px solid orange; }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; padding: 10px 2%; }
+    .temple-logo { width: 80px; height: 80px; }
+    .top-bar h1 { font-size: 28px; color: #e24343; font-weight: bold; text-align: center; flex-grow: 1; }
+    .lang-switch { display: flex; gap: 5px; }
+    .lang-btn { background-color: #f6e9c4; border: none; padding: 5px 10px; cursor: pointer; font-weight: bold; }
+    .lang-btn.active { background-color: #f1c40f; }
+    nav { background-color: orange; }
+    nav ul { display: flex; justify-content: center; flex-wrap: wrap; padding: 0; margin: 0; list-style: none; }
+    nav ul li a { display: block; padding: 14px 20px; color: #000; text-decoration: none; font-weight: bold; }
+    nav ul li a:hover, nav ul li a.active { background-color: #ffd180; color: #222; }
+    .social-work-section { padding: 40px 20px; background-color: #f9f9f9; text-align: center; }
+    .social-work-section h2 { font-size: 2rem; margin-bottom: 20px; color: #333; }
+    .social-content { max-width: 800px; margin: auto; }
+    .social-content p { margin: 20px 0; font-size: 1.1rem; color: #555; }
+    .support-btn { background-color: #007BFF; color: white; padding: 12px 28px; border: none; border-radius: 8px; font-size: 1rem; cursor: pointer; transition: background-color 0.3s ease; }
+    .support-btn:hover { background-color: #0056b3; }
+    footer { background: #222; color: white; text-align: center; padding: 30px 15px 20px; font-size: 14px; }
+    .footer-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .footer-links a { color: white; text-decoration: none; font-weight: 500; }
+    .footer-links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+      <h1 data-en="SHREE MADIWALESHWAR MAHAMATH" data-kn="ಶ್ರೀ ಮಡಿವಾಳೇಶ್ವರ ಮಹಾಮಠ">SHREE MADIWALESHWAR MAHAMATH</h1>
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="switchLang('en')">English</button>
+        <button class="lang-btn" onclick="switchLang('kn')">ಕನ್ನಡ</button>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" data-en="Home" data-kn="ಮುಖಪುಟ">Home</a></li>
+        <li><a href="about.html" data-en="About Us" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About Us</a></li>
+        <li><a href="gallery.html" data-en="Gallery" data-kn="ಗ್ಯಾಲರಿ">Gallery</a></li>
+        <li><a href="news.html" data-en="News & Media" data-kn="ಸುದ್ದಿ & ಮಾಧ್ಯಮ">News & Media</a></li>
+        <li><a href="social.html" class="active" data-en="Social Work" data-kn="ಸಾಮಾಜಿಕ ಕೆಲಸ">Social Work</a></li>
+        <li><a href="event.html" data-en="Events" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Events</a></li>
+        <li><a href="donation.html" data-en="Donation" data-kn="ದಾನ">Donation</a></li>
+        <li><a href="contact.html" data-en="Contact Us" data-kn="ಸಂಪರ್ಕಿಸಿ">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Social Work Section -->
+  <section class="social-work-section">
+    <h2 data-en="Our Social Work" data-kn="ನಮ್ಮ ಸಾಮಾಜಿಕ ಕೆಲಸ">Our Social Work</h2>
+    <div class="social-content">
+      <p data-en="Schools and Colleges are running under Madiwaleswar Math. Medical Camps are arranged in the Math Premises. Show your active participation in supporting us." 
+         data-kn="ಮಡಿವಾಳೇಶ್ವರ ಮಠದಡಿ ಶಾಲೆಗಳು ಮತ್ತು ಕಾಲೇಜುಗಳು ನಡೆಯುತ್ತಿವೆ. ಮಠ ಆವರಣದಲ್ಲಿ ವೈದ್ಯಕೀಯ ಶಿಬಿರಗಳು ಆಯೋಜಿಸಲಾಗುತ್ತವೆ. ನಮ್ಮನ್ನು ಬೆಂಬಲಿಸಲು ನಿಮ್ಮ ಸಕ್ರಿಯ ಭಾಗವಹಿಸು.">
+        Schools and Colleges are running under Madiwaleswar Math...
+        Madiwaleswar Kalyan Mantapa is run under the Madiwaleswar Math Organization. 
+Medical Camps:-
+Medical Camps are arranged in the Math Premises for many diseases. Guidance and checkup is provided to all visitors without any charge.
+Show your active participation in supporting us.
+Thank You.
+      </p>
+      <a href="donation.html"><button class="support-btn" data-en="Support Us" data-kn="ನಮ್ಮನ್ನು ಬೆಂಬಲಿಸಿ">Support Us</button></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 data-en="📍 Temple Address" data-kn="📍 ದೇವಾಲಯ ವಿಳಾಸ">📍 Temple Address</h2>
+        <p data-en="Madiwaleswar Math, Yedrami, Dist.Kalaburagi- 585325, Karnataka, India"
+           data-kn="ಮಡಿವಾಳೇಶ್ವರ ಮಠ, ಯೆದ್ರಾಮಿ, ಜಿಲ್ಲೆ ಕಲಬುರಗಿ-585325, ಕರ್ನಾಟಕ, ಭಾರತ">
+           Madiwaleswar Math, Yedrami, Dist.Kalaburagi-585325, Karnataka, India
+        </p>
+      </div>
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 data-en="🕉️ Pooja Timings" data-kn="🕉️ ಪೂಜೆ ಸಮಯ">🕉️ Pooja Timings</h2>
+        <p data-en="Mon - Sun: 8am - 6pm" data-kn="ಸೋಮವಾರ - ಭಾನುವಾರ: ಬೆಳಿಗ್ಗೆ 8 - ಸಂಜೆ 6">Mon - Sun: 8am - 6pm</p>
+      </div>
+      <div style="flex: 1 1 300px;">
+        <h2 data-en="📞 Contact & Social" data-kn="📞 ಸಂಪರ್ಕ & ಸಾಮಾಜಿಕ">📞 Contact & Social</h2>
+        <p data-en="Phone: +9980792717, 9590732345" data-kn="ದೂರವಾಣಿ: +9980792717, 9590732345">
+          Phone: +9980792717, 9590732345
+        </p>
+         <div class="social-icons">
+  <a href="https://www.facebook.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-facebook fa-lg"></i>
+  </a>
+  <a href="https://www.instagram.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-instagram fa-lg"></i>
+  </a>
+  <a href="https://www.youtube.com/@Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-youtube fa-lg"></i>
+  </a>
+</div>
+      </div>
+    </div>
+    <hr style="margin: 30px 0; border: 1px solid #444;">
+    <p data-en="©2025 Website Developed by Guru Software Solution, Pune."
+       data-kn="©2025 ವೆಬ್‌ಸೈಟ್ ಗುರು ಸಾಫ್ಟ್‌ವೇರ್ ಸೊಲ್ಯೂಷನ್, ಪುಣೆ ಅವರಿಂದ ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಗಿದೆ.">
+       ©2025 Website Developed by Guru Software Solution, Pune.
+    </p>
+  </footer>
+
+  <!-- Language Switch Script -->
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll("[data-en]").forEach(el => {
+        el.textContent = el.getAttribute("data-" + lang);
+      });
+
+      // Toggle active button
+      document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.remove("active"));
+      document.querySelector(".lang-btn[onclick*='" + lang + "']").classList.add("active");
+    }
+  </script>
+</body>
+</html>

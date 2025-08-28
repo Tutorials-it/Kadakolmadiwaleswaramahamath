@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #fff6e5; color: #333; }
+    header { background: white; border-bottom: 2px solid orange; }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; padding: 10px 2%; flex-wrap: wrap; }
+    .temple-logo { width: 70px; height: 70px; }
+    .top-bar h1 { font-size: 22px; color: #e24343; font-weight: bold; text-align: center; flex-grow: 1; }
+    .lang-switch { display: flex; gap: 5px; }
+    .lang-btn { background-color: #f6e9c4; border: none; padding: 6px 12px; cursor: pointer; font-weight: bold; border-radius: 5px; }
+    .lang-btn.active { background-color: #f1c40f; }
+    nav { background-color: orange; }
+    nav ul { display: flex; justify-content: center; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+    nav ul li a { display: block; padding: 12px 18px; color: #000; text-decoration: none; font-weight: bold; }
+    nav ul li a:hover, nav ul li a.active { background-color: #ffd180; color: #222; }
+    .contact-container { background: linear-gradient(to bottom, #ffa733, #ffcc66); text-align: center; padding: 20px; }
+    .contact-container h2 { color: white; }
+    .form-container { max-width: 800px; margin: 0 auto; }
+    form input, form textarea { width: 30%; margin: 10px; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    form textarea { width: 94%; height: 100px; resize: none; }
+    form button { padding: 10px 20px; background-color: #333; color: white; border: none; cursor: pointer; border-radius: 5px; }
+    footer { background: #222; color: white; padding: 30px 15px; font-size: 14px; }
+    .footer-container { display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto; }
+    .footer-section { flex: 1 1 300px; margin-bottom: 20px; }
+    .footer-section h2 { color: #fdd835; font-size: 20px; margin-bottom: 10px; }
+    .footer-links a { color: #fdd835; margin-right: 15px; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
+    .map { width: 100%; height: 300px; margin-top: 10px; }
+    @media screen and (max-width: 768px) {
+      .top-bar { flex-direction: column; }
+      .top-bar h1 { font-size: 18px; }
+      form input { width: 90%; }
+      nav ul { flex-direction: column; align-items: center; }
+      .footer-container { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="top-bar">
+    <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+    <h1 data-en="SHREE MADIWALESHWAR MAHAMATH" data-kn="ಶ್ರೀ ಮಡಿವಾಳೇಶ್ವರ ಮಹಾಮಠ">SHREE MADIWALESHWAR MAHAMATH</h1>
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="switchLang('en')">English</button>
+      <button class="lang-btn" onclick="switchLang('kn')">ಕನ್ನಡ</button>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html" data-en="Home" data-kn="ಮುಖಪುಟ">Home</a></li>
+      <li><a href="about.html" data-en="About Us" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About Us</a></li>
+      <li><a href="gallery.html" data-en="Gallery" data-kn="ಗ್ಯಾಲರಿ">Gallery</a></li>
+      <li><a href="news.html" data-en="News & Media" data-kn="ಸುದ್ದಿ ಮತ್ತು ಮಾಧ್ಯಮ">News & Media</a></li>
+      <li><a href="social.html" data-en="Social Work" data-kn="ಸಾಮಾಜಿಕ ಕೆಲಸ">Social Work</a></li>
+      <li><a href="event.html" data-en="Events" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Events</a></li>
+      <li><a href="donation.html" data-en="Donation" data-kn="ದಾನ">Donation</a></li>
+      <li><a href="contact.html" data-en="Contact Us" data-kn="ಸಂಪರ್ಕಿಸಿ" class="active">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="contact-container">
+  <h2 data-en="Contact Us" data-kn="ಸಂಪರ್ಕಿಸಿ">Contact us</h2>
+  <div class="form-container">
+    <form>
+      <input type="text" placeholder="First Name" data-en="First Name" data-kn="ಮೊದಲ ಹೆಸರು" required>
+      <input type="text" placeholder="Last Name" data-en="Last Name" data-kn="ಕೊನೆಯ ಹೆಸರು" required>
+      <input type="email" placeholder="Email *" data-en="Email *" data-kn="ಇಮೇಲ್ *" required><br>
+      <textarea placeholder="Message" data-en="Message" data-kn="ಸಂದೇಶ"></textarea><br>
+      <button type="submit" data-en="Send" data-kn="ಕಳುಹಿಸಿ">Send</button>
+    </form>
+  </div>
+</div>
+
+<div class="map">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18..." width="100%" height="100%" frameborder="0"></iframe>
+</div>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h2 data-en="📍 Temple Address" data-kn="📍 ದೇವಸ್ಥಾನದ ವಿಳಾಸ">📍 Temple Address</h2>
+      <p data-en="Madiwaleswar Math, Yedrami, Dist.Kalaburagi-585325, Karnataka, India"
+         data-kn="ಮಡಿವಾಳೇಶ್ವರ ಮಠ, ಯಡ್ರಾಮಿ, ಜಿಲ್ಲೆ ಕಲಬುರಗಿ-585325, ಕರ್ನಾಟಕ, ಭಾರತ">
+        Madiwaleswar Math,<br> Yedrami, Dist.Kalaburagi-585325,<br> Karnataka, India
+      </p>
+    </div>
+    <div class="footer-section">
+      <h2 data-en="🕉️ Pooja Timings" data-kn="🕉️ ಪೂಜಾ ಸಮಯ">🕉️ Pooja Timings</h2>
+      <p data-en="Mon - Sun: 8am - 6pm" data-kn="ಸೋಮವಾರ - ಭಾನುವಾರ: ಬೆಳಿಗ್ಗೆ 8 - ಸಂಜೆ 6">Mon - Sun: 8am - 6pm</p>
+    </div>
+    <div class="footer-section">
+      <h2 data-en="📞 Contact & Social" data-kn="📞 ಸಂಪರ್ಕ ಮತ್ತು ಸಾಮಾಜಿಕ">📞 Contact & Social</h2>
+      <p data-en="Phone: +9980792717, 9590732345"
+         data-kn="ಫೋನ್: +9980792717, 9590732345">
+           Gosh ala<br>
+          Kurshi udog<br>
+          Mass marriage <br>
+          Ayurvedic guidance<br> 
+         Phone: +9980792717 <br> 9590732345
+      </p>
+       <div class="social-icons">
+  <a href="https://www.facebook.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-facebook fa-lg"></i>
+  </a>
+  <a href="https://www.instagram.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-instagram fa-lg"></i>
+  </a>
+  <a href="https://www.youtube.com/@Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-youtube fa-lg"></i>
+  </a>
+</div>
+    </div>
+  </div>
+  <hr style="border: 1px solid #444;">
+  <p style="text-align:center;" data-en="©2025 Website Developed by Guru Software Solution, Pune."
+     data-kn="©2025 ವೆಬ್‌ಸೈಟ್ ನಿರ್ಮಾಣ: ಗುರು ಸಾಫ್ಟ್‌ವೇರ್ ಸೊಲ್ಯೂಷನ್, ಪುಣೆ.">
+     ©2025 Website Developed by Guru Software Solution, Pune.
+  </p>
+</footer>
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll("[data-en]").forEach(el => {
+    el.textContent = el.getAttribute("data-" + lang);
+  });
+  document.querySelectorAll("[placeholder]").forEach(el => {
+    if(el.getAttribute("data-" + lang)){
+      el.placeholder = el.getAttribute("data-" + lang);
+    }
+  });
+  document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.remove("active"));
+  document.querySelector(".lang-btn[onclick*='"+lang+"']").classList.add("active");
+}
+</script>
+</body>
+</html>

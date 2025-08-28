@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Donation | Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff6e5;
+      color: #333;
+    }
+
+    header {
+      background: white;
+      padding-bottom: 0;
+      border-bottom: 2px solid orange;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 2%;
+    }
+
+    .temple-logo {
+      width: 80px;
+      height: 80px;
+    }
+
+    .top-bar h1 {
+      font-size: 28px;
+      color: #e24343;
+      font-weight: bold;
+      text-align: center;
+      flex-grow: 1;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 5px;
+    }
+
+    .lang-btn {
+      background-color: #f6e9c4;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .lang-btn.active {
+      background-color: #f1c40f;
+    }
+
+    nav {
+      background-color: orange;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 14px 20px;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background-color: #ffd180;
+      color: #222;
+    }
+
+    .slider-section {
+      background: #ffa94d;
+      padding: 30px 0;
+    }
+
+    .slider-container {
+      position: relative;
+      max-width: 90%;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    .slider-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      gap: 20px;
+    }
+
+    .slide {
+      width: 300px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #555;
+      cursor: pointer;
+    }
+
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #fff8e1;
+      border: none;
+      font-size: 24px;
+      padding: 10px;
+      cursor: pointer;
+      z-index: 10;
+      border-radius: 50%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .slider-btn.left { left: 10px; }
+    .slider-btn.right { right: 10px; }
+
+    .preview-container {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .preview-container.active {
+      display: flex;
+    }
+
+    .preview-overlay {
+      position: relative;
+    }
+
+    .preview-image {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 10px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      font-size: 30px;
+      color: white;
+      background: red;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      text-align: center;
+      line-height: 35px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #e24343;
+      color: white;
+      text-align: center;
+      padding: 30px 15px 20px;
+      font-size: 14px;
+    }
+
+    .footer-section {
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #fdf9f3;
+    }
+
+    .donation-wrapper {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .donation-form {
+      flex: 1;
+      background-color: #ffd14c;
+      padding: 40px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .form-content {
+      background-color: #fffdf6;
+      padding: 30px;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .form-content h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .form-section {
+      margin-bottom: 20px;
+    }
+
+    .form-section label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .button-group button {
+      flex: 1;
+      min-width: 100px;
+      padding: 10px;
+      background-color: #fff;
+      border: 2px solid #ffd14c;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: all 0.2s ease-in-out;
+      font-size: 16px;
+    }
+
+    .button-group button.active,
+    .button-group button:hover {
+      background-color: #ffd14c;
+    }
+
+    textarea {
+      width: 100%;
+      height: 80px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: none;
+      font-size: 14px;
+    }
+
+    .char-count {
+      text-align: right;
+      font-size: 12px;
+      color: #999;
+      margin-top: 5px;
+    }
+
+    .donate-button {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      background-color: #ff9800;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .donate-button:hover {
+      background-color: #f57c00;
+    }
+
+    .image-side {
+      flex: 1;
+      background: url('your-image.jpg') center/cover no-repeat;
+    }
+
+    @media (max-width: 768px) {
+      .donation-wrapper {
+        flex-direction: column;
+      }
+
+      .image-side {
+        height: 300px;
+      }
+    }
+    .image-side {
+      flex: 1;
+      background: url('images/donation.png') center center / cover no-repeat;
+      min-height: 100vh;
+    }
+    @media (max-width: 768px) {
+      .top-bar {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .top-bar h1 {
+        font-size: 20px;
+        margin: 10px 0;
+      }
+
+      .temple-logo {
+        width: 60px;
+        height: 60px;
+      }
+
+      nav ul {
+        flex-direction: column;
+      }
+
+      nav ul li a {
+        padding: 10px;
+        text-align: center;
+      }
+
+      .form-content {
+        padding: 20px;
+      }
+
+      .form-content h2 {
+        font-size: 22px;
+      }
+
+      .button-group {
+        flex-direction: column;
+      }
+
+      .button-group button {
+        width: 100%;
+      }
+
+      textarea {
+        height: 60px;
+      }
+
+      .donate-button {
+        font-size: 14px;
+        padding: 12px;
+      }
+
+      .image-side {
+        min-height: 250px;
+      }
+
+      footer {
+        padding: 30px 10px;
+        text-align: center;
+      }
+
+      footer div {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .footer-section,
+      .footer-links {
+        margin-bottom: 15px;
+      }
+
+      .footer-links {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .footer-links a {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+      <h1>SHREE MADIWALESHWAR MAHAMATH</h1>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="news.html">News & Media</a></li>
+        <li><a href="social.html">Social Work</a></li>
+        <li><a href="event.html">Events</a></li>
+        <li><a href="donation.html" class="active">Donation</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="donation-wrapper">
+    <!-- Form Side -->
+    <div class="donation-form">
+      <div class="form-content">
+        <h2>Make a donation</h2>
+
+        <!-- Frequency -->
+        <div class="form-section">
+          <label>Frequency</label>
+          <div class="button-group" id="frequency-buttons">
+            <button class="active">One time</button>
+            <button>Monthly</button>
+          </div>
+        </div>
+
+        <!-- Amount -->
+        <div class="form-section">
+          <label>Amount</label>
+          <div class="button-group" id="amount-buttons">
+            <button class="active" data-amount="50">₹50</button>
+            <button data-amount="100">₹100</button>
+            <button data-amount="200">₹200</button>
+            <button data-amount="500">₹500</button>
+            <button data-amount="custom">Other</button>
+          </div>
+          <input type="number" id="custom-amount" placeholder="Enter custom amount" style="margin-top:10px; display:none; width:100%; padding:8px; border-radius:6px; border:1px solid #ccc;" />
+        </div>
+
+        <!-- Comment -->
+        <div class="form-section">
+          <label>Comment (optional)</label>
+          <textarea maxlength="100" id="comment"></textarea>
+          <div class="char-count" id="char-count">0/100</div>
+        </div>
+
+        <!-- Donate Button -->
+        <button class="donate-button" id="donateBtn">Donate ₹50</button>
+      </div>
+    </div>
+
+    <!-- Image Side -->
+    <div class="image-side"></div>
+  </div>
+
+  <script>
+    // --- Donation interactions (kept, with small hooks to i18n) ---
+    const amountButtons = document.querySelectorAll("#amount-buttons button");
+    const frequencyButtons = document.querySelectorAll("#frequency-buttons button");
+    const customAmountInput = document.getElementById("custom-amount");
+    const donateBtn = document.getElementById("donateBtn");
+    const commentBox = document.getElementById("comment");
+    const charCount = document.getElementById("char-count");
+
+    let selectedAmount = 50;
+
+    // --- Language data & helpers ---
+    let currentLang = "en";
+    const i18n = {
+      en: {
+        title: "SHREE MADIWALESHWAR MAHAMATH",
+        nav: ["Home","About Us","Gallery","News & Media","Social Work","Events","Donation","Contact Us"],
+        donationTitle: "Make a donation",
+        labels: {
+          frequency: "Frequency",
+          amount: "Amount",
+          comment: "Comment (optional)"
+        },
+        freqBtns: ["One time","Monthly"],
+        other: "Other",
+        placeholderAmount: "Enter custom amount",
+        donateLabel: (amt)=>`Donate ₹${amt}`,
+        thanks: (amt)=>`Thank you for donating ₹${amt}`,
+        footerH2: ["📍 Temple Address", "🕉️ Pooja Timings", "📞 Contact & Social"],
+        phoneLabel: "Phone:"
+      },
+      kn: {
+        title: "ಶ್ರೀ ಮಡಿವಾಳೇಶ್ವರ ಮಹಾಮಠ",
+        nav: ["ಮುಖಪುಟ","ವಿವರ","ಗ್ಯಾಲರಿ","ಸುದ್ದಿ ಮತ್ತು ಮಾಧ್ಯಮ","ಸಾಮಾಜಿಕ ಸೇವೆ","ಕಾರ್ಯಕ್ರಮಗಳು","ದಾನ","ಸಂಪರ್ಕ"],
+        donationTitle: "ದಾನ ಮಾಡಿ",
+        labels: {
+          frequency: "ಆವೃತ್ತಿ",
+          amount: "ಮೊತ್ತ",
+          comment: "ಕಾಮೆಂಟ್ (ಐಚ್ಛಿಕ)"
+        },
+        freqBtns: ["ಒಮ್ಮೆ","ಮಾಸಿಕ"],
+        other: "ಇತರೆ",
+        placeholderAmount: "ಕಸ್ಟಮ್ ಮೊತ್ತ ನಮೂದಿಸಿ",
+        donateLabel: (amt)=>`₹${amt} ದಾನ ಮಾಡಿ`,
+        thanks: (amt)=>`₹${amt} ದಾನ ಮಾಡಿದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು`,
+        footerH2: ["📍 ದೇವಸ್ಥಾನದ ವಿಳಾಸ", "🕉️ ಪೂಜೆ ಸಮಯ", "📞 ಸಂಪರ್ಕ & ಸಾಮಾಜಿಕ"],
+        phoneLabel: "ಫೋನ್:"
+      }
+    };
+
+    function updateDonateBtnText() {
+      const amt = Number(selectedAmount) || 0;
+      donateBtn.textContent = i18n[currentLang].donateLabel(amt);
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+
+      // Toggle active button
+      document.querySelectorAll(".lang-btn").forEach(btn=>{
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+
+      // Header title
+      const titleEl = document.querySelector(".top-bar h1");
+      if (titleEl) titleEl.textContent = i18n[lang].title;
+
+      // Nav links (order-based)
+      const navLinks = document.querySelectorAll("nav ul li a");
+      i18n[lang].nav.forEach((txt,i)=>{
+        if (navLinks[i]) navLinks[i].textContent = txt;
+      });
+
+      // Donation section title
+      const donTitle = document.querySelector(".form-content h2");
+      if (donTitle) donTitle.textContent = i18n[lang].donationTitle;
+
+      // Labels (order-based: Frequency, Amount, Comment)
+      const labels = document.querySelectorAll(".form-section label");
+      if (labels[0]) labels[0].textContent = i18n[lang].labels.frequency;
+      if (labels[1]) labels[1].textContent = i18n[lang].labels.amount;
+      if (labels[2]) labels[2].textContent = i18n[lang].labels.comment;
+
+      // Frequency buttons
+      const freq = document.querySelectorAll("#frequency-buttons button");
+      if (freq[0]) freq[0].textContent = i18n[lang].freqBtns[0];
+      if (freq[1]) freq[1].textContent = i18n[lang].freqBtns[1];
+
+      // Amount "Other" button
+      const otherBtn = document.querySelector('#amount-buttons button[data-amount="custom"]');
+      if (otherBtn) otherBtn.textContent = i18n[lang].other;
+
+      // Custom amount placeholder
+      customAmountInput.placeholder = i18n[lang].placeholderAmount;
+
+      // Footer H2s (order-based)
+      const footerH2s = document.querySelectorAll("footer h2");
+      i18n[lang].footerH2.forEach((txt,i)=>{
+        if (footerH2s[i]) footerH2s[i].textContent = txt;
+      });
+
+      // Footer phone label (replace prefix only)
+      const contactP = document.querySelector("footer div > div:last-child p");
+      if (contactP) {
+        contactP.innerHTML = contactP.innerHTML.replace(/^\s*Phone:/i, i18n[lang].phoneLabel);
+      }
+
+      // Donate button text
+      updateDonateBtnText();
+    }
+
+    // Amount selection
+    amountButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        amountButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        const amount = button.dataset.amount;
+        if (amount === "custom") {
+          customAmountInput.style.display = "block";
+          selectedAmount = 0;
+        } else {
+          customAmountInput.style.display = "none";
+          selectedAmount = amount;
+        }
+        updateDonateBtnText();
+      });
+    });
+
+    // Custom amount typing
+    customAmountInput.addEventListener("input", () => {
+      selectedAmount = customAmountInput.value || 0;
+      updateDonateBtnText();
+    });
+
+    // Frequency toggle (visual only)
+    frequencyButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        frequencyButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+      });
+    });
+
+    // Comment counter
+    commentBox.addEventListener("input", () => {
+      charCount.textContent = `${commentBox.value.length}/100`;
+    });
+
+    // Donate button click (localized alert)
+    donateBtn.addEventListener("click", () => {
+      const amt = Number(selectedAmount) || 0;
+      alert(i18n[currentLang].thanks(amt));
+    });
+
+    // Language button clicks
+    document.querySelectorAll(".lang-btn").forEach(btn=>{
+      btn.addEventListener("click", ()=> setLanguage(btn.dataset.lang));
+    });
+
+    // Initialize
+    setLanguage("en");
+  </script>
+
+  <footer style="background-color: #222; color: #fff; padding: 40px 20px; font-family: 'Segoe UI', sans-serif;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+      <!-- Temple Info -->
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📍 Temple Address</h2>
+        <p style="line-height: 1.7;">
+          Madiwaleswar Math,<br>
+          Yedrami, Dist.Kalaburagi- 585325,<br>
+          Karnataka,India
+        </p>
+      </div>
+
+      <!-- Pooja Timings -->
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">🕉️ Pooja Timings</h2>
+        <p style="line-height: 1.7;">
+          Mon - Fri: 8am - 6pm<br>
+          Saturday: 8am - 6pm<br>
+          Sunday: 8am - 6pm
+        </p>
+      </div>
+
+      <!-- Contact & Social -->
+      <div style="flex: 1 1 300px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📞 Contact & Social</h2>
+        <p style="line-height: 1.7;">
+          Gosh ala<br>
+          Kurshi udog<br>
+          Mass marriage <br>
+          Ayurvedic gudaince<br> 
+
+          Phone: +9980792717,9590732345<br>
+        </p>
+         <div class="social-icons">
+  <a href="https://www.facebook.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-facebook fa-lg"></i>
+  </a>
+  <a href="https://www.instagram.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-instagram fa-lg"></i>
+  </a>
+  <a href="https://www.youtube.com/@Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-youtube fa-lg"></i>
+  </a>
+</div>
+      </div>
+    </div>
+
+    <hr style="margin: 30px 0; border: 1px solid #444;">
+    <p style="text-align: center; color: #aaa;">©2025 Website Developed by Guru Software Solution, Pune.</p>
+  </footer>
+
+  <!-- (Your existing slider script kept as-is if needed elsewhere) -->
+  <script>
+    let currentIndex = 0;
+    let autoSlideInterval;
+
+    window.onload = function () {
+      const slides = document.querySelectorAll(".slide");
+      const track = document.querySelector(".slider-track");
+
+      function updateSlider() {
+        if (!slides.length || !track) return;
+        const slideWidth = slides[0].clientWidth + 20;
+        track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+      }
+
+      window.prevSlide = function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          updateSlider();
+        }
+      }
+
+      window.nextSlide = function () {
+        if (!slides.length) return;
+        if (currentIndex < slides.length - 3) {
+          currentIndex++;
+        } else {
+          currentIndex = 0;
+        }
+        updateSlider();
+      }
+
+      if (typeof nextSlide === "function") {
+        autoSlideInterval = setInterval(nextSlide, 3000);
+      }
+
+      const previewContainer = document.querySelector(".preview-container");
+      if (!previewContainer) return;
+
+      const previewImg = previewContainer.querySelector(".preview-image");
+      const closeBtn = previewContainer.querySelector(".close-btn");
+
+      slides.forEach(slide => {
+        slide.addEventListener("click", () => {
+          previewImg.src = slide.src;
+          previewContainer.classList.add("active");
+          clearInterval(autoSlideInterval);
+        });
+      });
+
+      closeBtn && closeBtn.addEventListener("click", () => {
+        previewContainer.classList.remove("active");
+        autoSlideInterval = setInterval(nextSlide, 3000);
+      });
+
+      previewContainer.addEventListener("click", (e) => {
+        if (e.target.classList.contains("preview-container")) {
+          previewContainer.classList.remove("active");
+          autoSlideInterval = setInterval(nextSlide, 3000);
+        }
+      });
+    }
+  </script>
+</body>
+</html>

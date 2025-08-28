@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event | Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    .about-container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .about-container h2 {
+      text-align: center;
+      color: #e24343;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+      background: #fff8e1;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .about-section img {
+      width: 100%;
+      max-width: 400px;
+      object-fit: cover;
+    }
+
+    .about-text {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .about-text h3 {
+      margin-top: 0;
+      color: #6b3a1d;
+    }
+
+    .about-text p {
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+
+    /* Mobile Responsive Styling for Events Page */
+    @media (max-width: 768px) {
+      .top-bar {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+      }
+
+      .top-bar img.temple-logo {
+        width: 80px;
+        height: auto;
+        margin-bottom: 10px;
+      }
+
+      .top-bar h1 {
+        font-size: 20px;
+        text-align: center;
+      }
+
+      .lang-switch {
+        margin-top: 10px;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
+
+      .about-container h2 {
+        font-size: 24px;
+        padding: 0 10px;
+      }
+
+      .about-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .about-section img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .about-text {
+        padding: 15px;
+      }
+
+      .about-text h3 {
+        font-size: 20px;
+      }
+
+      .about-text h4 {
+        font-size: 18px;
+      }
+
+      .about-text h5 {
+        font-size: 16px;
+      }
+
+      footer div {
+        flex-direction: column;
+      }
+
+      footer div > div {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+
+      footer h2 {
+        font-size: 18px;
+      }
+
+      footer p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-bar" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;">
+      <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+      <h1 data-en="SHREE MADIWALESHWAR MAHAMATH" data-kn="ಶ್ರೀ ಮಡಿಯವಾಳೇಶ್ವರ ಮಹಾಮಠ">SHREE MADIWALESHWAR MAHAMATH</h1>
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" onclick="setLanguage('kn')">ಕನ್ನಡ</button>
+      </div>
+    </div>
+
+    <nav>
+      <ul style="display:flex;flex-wrap:wrap;gap:15px;list-style:none;justify-content:center;padding:0;margin:10px 0;">
+        <li><a href="index.html" data-en="Home" data-kn="ಮುಖಪುಟ">Home</a></li>
+        <li><a href="about.html" data-en="About Us" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About Us</a></li>
+        <li><a href="gallery.html" data-en="Gallery" data-kn="ಗ್ಯಾಲರಿ">Gallery</a></li>
+        <li><a href="news.html" data-en="News & Media" data-kn="ಸುದ್ದಿ & ಮಾಧ್ಯಮ">News & Media</a></li>
+        <li><a href="social.html" data-en="Social Work" data-kn="ಸಾಮಾಜಿಕ ಕಾರ್ಯ">Social Work</a></li>
+        <li><a href="event.html" class="active" data-en="Events" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Events</a></li>
+        <li><a href="donation.html" data-en="Donation" data-kn="ದಾನ">Donation</a></li>
+        <li><a href="contact.html" data-en="Contact Us" data-kn="ಸಂಪರ್ಕಿಸಿ">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Events Content -->
+  <div class="about-container">
+    <h2 data-en="Events" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Events</h2>
+
+    <div class="about-section">
+      <img src="images/event1.png" alt="Event 1">
+      <div class="about-text">
+        <h3 data-en="Philosophical Sahitya Conference - District Kannada Sahitya Parishad, Kalaburagi."
+            data-kn="ತತ್ವಶಾಸ್ತ್ರ ಸಾಹಿತ್ಯ ಸಮ್ಮೇಳನ - ಜಿಲ್ಲಾ ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್, ಕಲಬುರಗಿ.">
+          Philosophical Sahitya Conference - District Kannada Sahitya Parishad, Kalaburagi.
+        </h3>
+        <h4 data-en="Conference President: Mr. Sh. Br. Dr. Rudramuni Shivacharya"
+            data-kn="ಸಮ್ಮೇಳನಾಧ್ಯಕ್ಷರು: ಶ್ರೀ ಬ್ರಹ್ಮಚಾರಿ ಡಾ. ರುದ್ರಮುನಿ ಶಿವಾಚಾರ್ಯ">
+          Conference President: Mr. Sh. Br. Dr. Rudramuni Shivacharya
+        </h4>
+        <h5 data-en="Location: Kannada Bhavan, Kalaburagi."
+            data-kn="ಸ್ಥಳ: ಕನ್ನಡ ಭವನ, ಕಲಬುರಗಿ.">
+          Location: Kannada Bhavan, Kalaburagi.
+        </h5>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <img src="images/event2.png" alt="Event 2">
+      <div class="about-text">
+        <h3 data-en="Sri Vireshwar Shivayogi" data-kn="ಶ್ರೀ ವೀರೇಶ್ವರ ಶಿವಯೋಗಿ">Sri Vireshwar Shivayogi</h3>
+        <h4 data-en="34th Punya Smaranotsava" data-kn="೩೪ನೇ ಪುಣ್ಯ ಸ್ಮರಣೋತ್ಸವ">34th Punya Smaranotsava</h4>
+        <h5 data-en="Date: 10-07-2023 (Monday)" data-kn="ದಿನಾಂಕ: ೧೦-೦೭-೨೦೨೩ (ಸೋಮವಾರ)">Date: 10-07-2023 (Monday)</h5>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <img src="images/event3.png" alt="Event 3">
+      <div class="about-text">
+        <h3 data-en="Padayatra" data-kn="ಪಾದಯಾತ್ರೆ">Padayatra</h3>
+        <h4 data-en="Shri Madiwaleswar Mahamath, Sukshektra Kadakola"
+            data-kn="ಶ್ರೀ ಮಡಿಯವಾಳೇಶ್ವರ ಮಹಾಮಠ, ಸುಕ್ಷೇತ್ರ ಕಡಕೋಲಾ">
+          Shri Madiwaleswar Mahamath, Sukshektra Kadakola
+        </h4>
+        <h5 data-en="Date: 16-08-2024 (Friday)" data-kn="ದಿನಾಂಕ: ೧೬-೦೮-೨೦೨೪ (ಶುಕ್ರವಾರ)">Date: 16-08-2024 (Friday)</h5>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <img src="images/event4.png" alt="Event 4">
+      <div class="about-text">
+        <h3 data-en="28th Jatra Festival & Rathotsav 2022"
+            data-kn="೨೮ನೇ ಜಾತ್ರಾ ಮಹೋತ್ಸವ ಮತ್ತು ರಥೋತ್ಸವ ೨೦೨೨">
+          28th Jatra Festival & Rathotsav 2022
+        </h3>
+        <h4 data-en="Shri Madiwaleswar Mahamath, Sukshektra Kadakola"
+            data-kn="ಶ್ರೀ ಮಡಿಯವಾಳೇಶ್ವರ ಮಹಾಮಠ, ಸುಕ್ಷೇತ್ರ ಕಡಕೋಲಾ">
+          Shri Madiwaleswar Mahamath, Sukshektra Kadakola
+        </h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer style="background-color:#222;color:#fff;padding:40px 20px;font-family:'Segoe UI',sans-serif;">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;max-width:1200px;margin:auto;">
+      <div style="flex:1 1 300px;margin-bottom:20px;">
+        <h2 style="color:#fdd835;" data-en="📍 Temple Address" data-kn="📍 ದೇವಸ್ಥಾನದ ವಿಳಾಸ">📍 Temple Address</h2>
+        <p data-en="Madiwaleswar Math, Yedrami, Dist.Kalaburagi- 585325, Karnataka, India"
+           data-kn="ಮಡಿಯವಾಳೇಶ್ವರ ಮಠ, ಯೆದ್ರಾಮಿ, ಜಿಲ್ಲೆ ಕಲಬುರಗಿ- ೫೮೫೩೨೫, ಕರ್ನಾಟಕ, ಭಾರತ">
+          Madiwaleswar Math, Yedrami, Dist.Kalaburagi- 585325, Karnataka, India
+        </p>
+      </div>
+      <div style="flex:1 1 300px;margin-bottom:20px;">
+        <h2 style="color:#fdd835;" data-en="🕉️ Pooja Timings" data-kn="🕉️ ಪೂಜಾ ಸಮಯ">🕉️ Pooja Timings</h2>
+        <p data-en="Mon - Sun: 8am - 6pm" data-kn="ಸೋಮವಾರ - ಭಾನುವಾರ: ಬೆಳಗ್ಗೆ ೮ - ಸಂಜೆ ೬">
+          Mon - Sun: 8am - 6pm
+        </p>
+      </div>
+      <div style="flex:1 1 300px;">
+        <h2 style="color:#fdd835;" data-en="📞 Contact & Social" data-kn="📞 ಸಂಪರ್ಕ ಮತ್ತು ಸಾಮಾಜಿಕ">📞 Contact & Social</h2>
+        <p data-en="Goshala, Krushi Udyog, Mass Marriage, Ayurvedic Guidance
+          Phone: +9980792717, 9590732345"
+           data-kn="ಗೋಶಾಲೆ, ಕೃಷಿ ಉದ್ಯೋಗ, ಸಾಮೂಹಿಕ ವಿವಾಹ, ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ
+            ಫೋನ್: +೯೯೮೦೭೯೨೭೧೭, ೯೫೯೦೭೩೨೩೪೫">
+          Goshala, Krushi Udyog, Mass Marriage, Ayurvedic Guidance<br>Phone: +9980792717, 9590732345
+        </p>
+         <div class="social-icons">
+  <a href="https://www.facebook.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-facebook fa-lg"></i>
+  </a>
+  <a href="https://www.instagram.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-instagram fa-lg"></i>
+  </a>
+  <a href="https://www.youtube.com/@Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-youtube fa-lg"></i>
+  </a>
+</div>
+      </div>
+    </div>
+    <hr style="margin:30px 0;border:1px solid #444;">
+    <p style="text-align:center;color:#aaa;" data-en="©2025 Website Developed by Guru Software Solution, Pune."
+       data-kn="©೨೦೨೫ ವೆಬ್‌ಸೈಟ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದವರು ಗುರು ಸಾಫ್ಟ್‌ವೇರ್ ಸೊಲ್ಯೂಶನ್, ಪುಣೆ.">
+      ©2025 Website Developed by Guru Software Solution, Pune.
+    </p>
+  </footer>
+
+  <script>
+    function setLanguage(lang) {
+      document.querySelectorAll("[data-en]").forEach(el => {
+        el.innerHTML = el.getAttribute(lang === "kn" ? "data-kn" : "data-en");
+      });
+
+      document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.remove("active"));
+      document.querySelector(`.lang-btn${lang === "kn" ? ":nth-child(2)" : ":nth-child(1)"}`).classList.add("active");
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>News | Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    .news-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .news-container h2 {
+      text-align: center;
+      color: #e24343;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+    .single-news-image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+    }
+    .single-news-image img {
+      max-width: 100%;
+      width: 80%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .news-container { padding: 10px; }
+      .news-container h2 { font-size: 24px; }
+      .single-news-image img { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+      <h1 class="lang" data-en="SHREE MADIWALESHWAR MAHAMATH" data-kn="ಶ್ರೀ ಮಡಿಯವಲೇಶ್ವರ ಮಹಾಮಠ">SHREE MADIWALESHWAR MAHAMATH</h1>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" class="lang" data-en="Home" data-kn="ಮುಖಪುಟ">Home</a></li>
+        <li><a href="about.html" class="lang" data-en="About Us" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About Us</a></li>
+        <li><a href="gallery.html" class="lang" data-en="Gallery" data-kn="ಗ್ಯಾಲರಿ">Gallery</a></li>
+        <li><a href="news.html" class="active lang" data-en="News & Media" data-kn="ಸುದ್ದಿ ಮತ್ತು ಮಾಧ್ಯಮ">News & Media</a></li>
+        <li><a href="social.html" class="lang" data-en="Social Work" data-kn="ಸಾಮಾಜಿಕ ಕೆಲಸ">Social Work</a></li>
+        <li><a href="event.html" class="lang" data-en="Events" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Events</a></li>
+        <li><a href="donation.html" class="lang" data-en="Donation" data-kn="ದಾನ">Donation</a></li>
+        <li><a href="contact.html" class="lang" data-en="Contact Us" data-kn="ಸಂಪರ್ಕಿಸಿ">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- News Section -->
+  <section class="news-container">
+    <h2 class="lang" data-en="Latest News & Media" data-kn="ಇತ್ತೀಚಿನ ಸುದ್ದಿ ಮತ್ತು ಮಾಧ್ಯಮ">Latest News & Media</h2>
+    <div class="single-news-image">
+      <img src="images/news.png" alt="Latest News Image">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: #222; color: #fff; padding: 40px 20px; font-family: 'Segoe UI', sans-serif;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+      
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 class="lang" data-en="📍 Temple Address" data-kn="📍 ದೇವಾಲಯ ವಿಳಾಸ" style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📍 Temple Address</h2>
+        <p style="line-height: 1.7;">
+          Madiwaleswar Math,<br>
+          Yedrami, Dist.Kalaburagi- 585325,<br>
+          Karnataka, India
+        </p>
+      </div>
+
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 class="lang" data-en="🕉️ Pooja Timings" data-kn="🕉️ ಪೂಜೆ ಸಮಯ" style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">🕉️ Pooja Timings</h2>
+        <p style="line-height: 1.7;" class="lang" 
+           data-en="Mon - Sun: 8am - 6pm" 
+           data-kn="ಸೋಮ - ಶುಕ್ರ: ಬೆಳಿಗ್ಗೆ 8 - ಸಂಜೆ 6
+ಶನಿವಾರ: ಬೆಳಿಗ್ಗೆ 8 - ಸಂಜೆ 6
+ಭಾನುವಾರ: ಬೆಳಿಗ್ಗೆ 8 - ಸಂಜೆ 6">
+          Mon - Sun: 8am - 6pm
+        </p>
+      </div>
+
+      <div style="flex: 1 1 300px;">
+        <h2 class="lang" data-en="📞 Contact & Social" data-kn="📞 ಸಂಪರ್ಕ ಮತ್ತು ಸಾಮಾಜಿಕ" style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📞 Contact & Social</h2>
+        <p style="line-height: 1.7;">
+          <span class="lang" data-en="Goshala" data-kn="ಗೋಶಾಲೆ">Goshala</span><br>
+          <span class="lang" data-en="Agriculture Service" data-kn="ಕೃಷಿ ಸೇವೆ">Agriculture Service</span><br>
+          <span class="lang" data-en="Mass Marriage" data-kn="ಸಾಮೂಹಿಕ ವಿವಾಹ">Mass Marriage</span><br>
+          <span class="lang" data-en="Ayurvedic Guidance" data-kn="ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ">Ayurvedic Guidance</span><br><br>
+          Phone: +9980792717<br>9590732345
+        </p>
+         <div class="social-icons">
+  <a href="https://www.facebook.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-facebook fa-lg"></i>
+  </a>
+  <a href="https://www.instagram.com/Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-instagram fa-lg"></i>
+  </a>
+  <a href="https://www.youtube.com/@Kadakolmadiwaleswaramahamath" target="_blank">
+    <i class="fab fa-youtube fa-lg"></i>
+  </a>
+</div>
+      </div>
+
+    </div>
+    <hr style="margin: 30px 0; border: 1px solid #444;">
+    <p style="text-align: center; color: #aaa;" class="lang" data-en="©2025 Website Developed by Guru Software Solution, Pune." data-kn="©2025 ಜಾಲತಾಣ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದವರು ಗುರು ಸಾಫ್ಟ್‌ವೇರ್ ಸೊಲ್ಯೂಶನ್, ಪುಣೆ.">
+      ©2025 Website Developed by Guru Software Solution, Pune.
+    </p>
+  </footer>
+
+  <!-- Language Switch Script -->
+  <script>
+    const langBtns = document.querySelectorAll(".lang-btn");
+    const langElements = document.querySelectorAll(".lang");
+
+    langBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        langBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const lang = btn.getAttribute("data-lang");
+        langElements.forEach(el => {
+          el.textContent = el.getAttribute(`data-${lang}`);
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
